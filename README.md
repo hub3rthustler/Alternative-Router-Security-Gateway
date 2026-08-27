@@ -11,24 +11,6 @@ Wirtualny homelab cyberbezpieczeństwa zbudowany w VMware Workstation. Projekt p
 Celem projektu jest pokazanie praktycznych umiejętności z obszaru sieci, firewalli, segmentacji, IDS oraz podstaw pracy analityka SOC.
 
 ---
-
-## Spis treści
-
-- [Opis projektu](#opis-projektu)
-- [Architektura](#architektura)
-- [Segmenty sieci](#segmenty-sieci)
-- [Stack technologiczny](#stack-technologiczny)
-- [Model bezpieczeństwa](#model-bezpieczeństwa)
-- [Scenariusze detekcji SOC](#scenariusze-detekcji-soc)
-- [Playbooki reakcji](#playbooki-reakcji)
-- [Co pokazuje projekt](#co-pokazuje-projekt)
-- [Struktura repozytorium](#struktura-repozytorium)
-- [Wpis do CV](#wpis-do-cv)
-- [Roadmap](#roadmap)
-- [Zakres i bezpieczeństwo](#zakres-i-bezpieczeństwo)
-
----
-
 ## Opis projektu
 
 Projekt symuluje środowisko, które można spotkać w małej organizacji: osobna strefa administracyjna, sieć użytkowników, segment SOC oraz izolowany segment laboratoryjny do kontrolowanych testów.
